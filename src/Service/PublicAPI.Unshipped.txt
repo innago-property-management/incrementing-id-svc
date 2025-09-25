@@ -1,0 +1,21 @@
+Innago.Public.IncrementingId.API.Handlers
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateFromSavedTemplateInput
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateFromSavedTemplateInput.GenerateFromSavedTemplateInput(string! Key, string! Model) -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateFromSavedTemplateInput.Key.get -> string!
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateFromSavedTemplateInput.Key.init -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateFromSavedTemplateInput.Model.get -> string!
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateFromSavedTemplateInput.Model.init -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateInput
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateInput.GenerateInput(string! Template, string! Model) -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateInput.Model.get -> string!
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateInput.Model.init -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateInput.Template.get -> string!
+Innago.Public.NotificationTemplater.API.HandlerModels.GenerateInput.Template.init -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.TemplateSaveInput
+Innago.Public.NotificationTemplater.API.HandlerModels.TemplateSaveInput.Key.get -> string!
+Innago.Public.NotificationTemplater.API.HandlerModels.TemplateSaveInput.Key.init -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.TemplateSaveInput.Template.get -> string!
+Innago.Public.NotificationTemplater.API.HandlerModels.TemplateSaveInput.Template.init -> void
+Innago.Public.NotificationTemplater.API.HandlerModels.TemplateSaveInput.TemplateSaveInput(string! Key, string! Template) -> void
+static Innago.Public.IncrementingId.API.Handlers.GetNextValue(string! entityName, StackExchange.Redis.Extensions.Core.Abstractions.IRedisDatabase! database, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<long>!
+static Innago.Public.IncrementingId.API.Handlers.Seed(string! entityName, long startingValue, StackExchange.Redis.Extensions.Core.Abstractions.IRedisDatabase! database, System.Threading.CancellationToken cancellationToken) -> System.Threading.Tasks.Task<bool>!

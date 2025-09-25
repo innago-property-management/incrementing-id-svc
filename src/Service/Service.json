@@ -1,0 +1,85 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Innago.Public.IncrementingId | v1",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/seed": {
+      "post": {
+        "tags": [
+          "id"
+        ],
+        "description": "Sets the initial value for a key",
+        "parameters": [
+          {
+            "name": "entityName",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "startingValue",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/get-id": {
+      "post": {
+        "tags": [
+          "id"
+        ],
+        "description": "Gets the next id for an entity",
+        "parameters": [
+          {
+            "name": "entityName",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": { },
+  "tags": [
+    {
+      "name": "id"
+    }
+  ]
+}
